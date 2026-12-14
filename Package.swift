@@ -15,9 +15,9 @@ let package = Package(
   
   dependencies: [
     .package(url: "https://github.com/Macro-swift/Macro.git",
-             from: "1.0.22"),
+             from: "1.0.74"),
     .package(url: "https://github.com/Macro-swift/MacroExpress.git",
-             from: "1.0.26"),
+             from: "1.0.74"),
     .package(url: "https://github.com/swift-server/swift-aws-lambda-runtime.git",
              from: "2.0.0"),
     .package(url: "https://github.com/swift-server/swift-aws-lambda-events.git",
